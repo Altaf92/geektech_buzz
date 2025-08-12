@@ -122,8 +122,8 @@ export default function ProductDetails({ params }) {
         </div>
 
         {/* Tabs Section */}
-        <div className="tabs-listing section pb-0 mt-3">
-          <ul className="product-tabs style2 list-unstyled d-flex-wrap d-flex-justify-start d-none d-md-flex">
+        <div className="tabs-listing section pb-0 mt-0">
+          <ul className="product-tabs style2 list-unstyled d-flex-wrap d-flex-justify-start  d-md-flex">
             <li className={activeTab === 'description' ? 'active' : ''}>
               <a className="tablink" onClick={() => setActiveTab('description')}>Description</a>
             </li>
@@ -138,7 +138,7 @@ export default function ProductDetails({ params }) {
           {/* Tab Contents */}
           <div className={`tab-content ${activeTab === 'description' ? 'active' : 'd-none'}`}>
             <div className="product-description mt-4">
-              <div className="col-12 col-sm-12 col-md-8 col-lg-12 mt-3">
+              <div className="col-12 col-sm-12 col-md-8 col-lg-12 mt-0 mt-md-3">
                 <h2>Description</h2>
                 <p className="text-justify">{product.longDescription}</p>
               </div>
@@ -147,7 +147,7 @@ export default function ProductDetails({ params }) {
 
           <div className={`tab-content ${activeTab === 'additionalInformation' ? 'active' : 'd-none'}`}>
             <div className="product-description mt-4">
-              <div className="col-12 col-sm-12 col-md-12 col-lg-12 mb-4 mb-md-0 mt-3">
+              <div className="col-12 col-sm-12 col-md-12 col-lg-12 mb-4 mb-md-0 mt-md-3">
                 <h2>Additional Information</h2>
                 <p className="text-justify">{product.additionalDescription}</p>
 
@@ -163,7 +163,7 @@ export default function ProductDetails({ params }) {
 
           <div className={`tab-content ${activeTab === 'reviews' ? 'active' : 'd-none'}`}>
             <div className="row mb-4">
-              <div className="col-12 col-sm-12 col-md-12 col-lg-6 mb-4 mt-5">
+              <div className="col-12 col-sm-12 col-md-12 col-lg-6 mb-4 mt-4">
                 <div className="spr-reviews">
                   <h3 className="spr-form-title">Customer Reviews</h3>
                   <div className="review-inner">

@@ -93,7 +93,7 @@ const PricingPlans = () => {
         </div>
       </div>
 
-      <div className="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 px-5 mb-5">
+      <div className="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 px-4 px-md-5 mb-5">
         {plans.map((plan, index) => (
           <div className="col" key={plan.id}>
             <div
@@ -106,7 +106,7 @@ const PricingPlans = () => {
               </div>
 
               {/* Features */}
-              <ul className="list-group list-group-flush text-start px-4 mb-4">
+              <ul className="list-group list-group-flush text-start px-3 px-md-4 mb-4">
                 {plan.features.map((feature, i) => (
                   <li
                     key={i}
@@ -118,9 +118,9 @@ const PricingPlans = () => {
                     }}
                   >
                     {feature.included ? (
-                      <i className="bi bi-check-circle-fill text-success fs-5"></i>
+                      <i className="bi bi-check text-white fs-5"></i>
                     ) : (
-                        <i className="bi bi-x-circle-fill text-danger fs-5"></i>
+                        <i className="bi bi-x text-danger fs-5"></i>
                     )}
                     {feature.text}
                   </li>
@@ -141,27 +141,28 @@ const PricingPlans = () => {
         ))}
 
         <style jsx>{`
-    .pricing-card {
-      background: linear-gradient(160deg, rgba(104, 32, 199, 0.8) 0%, rgba(27, 139, 245, 0.75) 100%);
-      backdrop-filter: blur(10px);
-      border-radius: 18px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
-      transition: transform 0.35s ease, box-shadow 0.35s ease;
-    }
-    .pricing-card:hover {
-      transform: translateY(-10px) scale(1.02);
-      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
-    }
-    .choose-btn:hover {
-      background: #fff;
-      color: #6820c7;
-      box-shadow: 0 0 12px rgba(255, 255, 255, 0.8);
-    }
+          .pricing-card {
+            background: linear-gradient(180deg, rgba(27, 139, 245, 0.85) 100%);
+            backdrop-filter: blur(10px);
+            border-radius: 18px;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+          }
+          .pricing-card:hover {
+            transform: translate(2px) scale(1.01);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+          }
+          .choose-btn:hover {
+            background: #fff;
+            color: #6820c7;
+            box-shadow: 0 0 12px rgba(255, 255, 255, 0.8);
+          }
 
-    .list-group-item:hover {
-      transform: translateX(3px);
-    }
-  `}</style>
+          .list-group-item:hover {
+            transform: translateX(3px);
+          }
+        `}
+        </style>
       </div>
 
 
